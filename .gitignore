@@ -1,1 +1,8 @@
 Hided/*.json
+
+# announce-gui (Python GUI tool)
+announce-gui/.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+announce-gui/shots/
